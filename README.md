@@ -1,4 +1,4 @@
-Eaglercraft Launcher Download [Here](https://github.com/theflex5710/eaglercraft-version/releases/download/launcher/Flame-Launcher-main.zip)
+Flex Launcher Download [Here](https://github.com/theflex5710/eaglercraft-version/releases/download/launcher/Flex-Launcher-main.zip)
 
 [26.3 Download](https://github.com/theflex5710/eaglercraft-version/releases/download/26.3/eaglercraft26-3.html)
 
